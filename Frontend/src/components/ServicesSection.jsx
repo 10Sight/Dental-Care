@@ -66,7 +66,11 @@ const ServicesSection = () => {
   const scrollToAppointment = () => {
     const element = document.getElementById('appointment');
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (window.lenis) {
+        window.lenis.scrollTo(element, { offset: 0, duration: 1.2 });
+      } else {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
   };
 
@@ -101,6 +105,8 @@ const ServicesSection = () => {
                     src={service.image}
                     alt={service.title}
                     className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                    loading="lazy"
+                    decoding="async"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-slate-900/70 to-transparent"></div>
                   <div className="absolute bottom-4 left-4">

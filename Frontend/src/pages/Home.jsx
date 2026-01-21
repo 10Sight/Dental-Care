@@ -30,17 +30,11 @@ const Home = () => {
       gestureDirection: 'vertical',
       smooth: true,
       smoothTouch: false,
-      touchMultiplier: 2,
+      touchMultiplier: 1.5,
     });
 
     lenisRef.current = lenis;
-
-    function raf(time) {
-      lenis.raf(time);
-      requestAnimationFrame(raf);
-    }
-
-    requestAnimationFrame(raf);
+    window.lenis = lenis;
 
     // Connect Lenis with ScrollTrigger
     lenis.on('scroll', ScrollTrigger.update);
@@ -59,6 +53,7 @@ const Home = () => {
       if (tickerRef.current) {
         gsap.ticker.remove(tickerRef.current);
       }
+      delete window.lenis;
     };
   }, []);
 

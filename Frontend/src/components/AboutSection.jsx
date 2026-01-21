@@ -147,9 +147,11 @@ const AboutSection = () => {
           <div ref={imageRef} className="relative">
             <div className="relative overflow-hidden rounded-2xl shadow-xl">
               <img
-                src="https://images.unsplash.com/photo-1643916800611-1302e8d27c38"
+                src="https://images.unsplash.com/photo-1643916800611-1302e8d27c38?auto=format&fit=crop&w=800&q=80"
                 alt="Modern dental clinic interior"
                 className="h-[500px] w-full object-cover"
+                loading="lazy"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/20 to-transparent"></div>
             </div>

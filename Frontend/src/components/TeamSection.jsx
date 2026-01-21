@@ -73,6 +73,8 @@ const TeamSection = () => {
                   src={member.image}
                   alt={member.name}
                   className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  loading="lazy"
+                  decoding="async"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-900/90 via-slate-900/40 to-transparent"></div>
 

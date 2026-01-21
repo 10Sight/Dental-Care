@@ -49,7 +49,11 @@ const HeroSection = () => {
   const scrollToAppointment = () => {
     const element = document.getElementById('appointment');
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (window.lenis) {
+        window.lenis.scrollTo(element, { offset: 0, duration: 1.2 });
+      } else {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
     }
   };
 
@@ -102,9 +106,11 @@ const HeroSection = () => {
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
               </Button>
               <Button
-                onClick={() =>
-                  document.getElementById('services').scrollIntoView({ behavior: 'smooth' })
-                }
+                onClick={() => {
+                  const el = document.getElementById('services');
+                  if (window.lenis) window.lenis.scrollTo(el);
+                  else el?.scrollIntoView({ behavior: 'smooth' });
+                }}
                 size="lg"
                 variant="outline"
                 className="border-2 border-teal-600 px-8 py-6 text-lg text-teal-600 hover:bg-teal-50"
@@ -130,9 +136,10 @@ const HeroSection = () => {
           <div ref={imageRef} className="relative">
             <div className="relative overflow-hidden rounded-2xl shadow-2xl">
               <img
-                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09"
+                src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=800&q=80"
                 alt="Modern Dental Clinic"
                 className="h-[600px] w-full object-cover"
+                decoding="async"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-slate-900/30 to-transparent"></div>
             </div>

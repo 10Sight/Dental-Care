@@ -6,7 +6,7 @@ export const services = [
     title: 'General Dentistry',
     description:
       'Comprehensive dental care including checkups, cleanings, and preventive treatments to maintain optimal oral health.',
-    image: 'https://images.unsplash.com/photo-1643660526741-094639fbe53a',
+    image: 'https://images.unsplash.com/photo-1643660526741-094639fbe53a?auto=format&fit=crop&w=600&q=80',
     icon: 'Activity',
   },
   {
@@ -14,7 +14,7 @@ export const services = [
     title: 'Cosmetic Dentistry',
     description:
       'Transform your smile with teeth whitening, veneers, and other aesthetic procedures for a confident look.',
-    image: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95',
+    image: 'https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=600&q=80',
     icon: 'Sparkles',
   },
   {
@@ -22,14 +22,14 @@ export const services = [
     title: 'Orthodontics',
     description:
       'Straighten your teeth with modern braces and clear aligners for a perfectly aligned smile.',
-    image: 'https://images.unsplash.com/photo-1584434081454-2a898b8e33d5',
+    image: 'https://images.unsplash.com/photo-1584434081454-2a898b8e33d5?auto=format&fit=crop&w=600&q=80',
     icon: 'Smile',
   },
   {
     id: 4,
     title: 'Dental Implants',
     description: 'Permanent tooth replacement solutions that look and function like natural teeth.',
-    image: 'https://images.unsplash.com/photo-1643916800611-1302e8d27c38',
+    image: 'https://images.unsplash.com/photo-1643916800611-1302e8d27c38?auto=format&fit=crop&w=600&q=80',
     icon: 'Hexagon',
   },
   {
@@ -37,14 +37,14 @@ export const services = [
     title: 'Root Canal Therapy',
     description:
       'Save damaged teeth with gentle, effective root canal treatments performed with advanced techniques.',
-    image: 'https://images.pexels.com/photos/287237/pexels-photo-287237.jpeg',
+    image: 'https://images.pexels.com/photos/287237/pexels-photo-287237.jpeg?auto=compress&cs=tinysrgb&w=600&q=80',
     icon: 'Heart',
   },
   {
     id: 6,
     title: 'Emergency Dental Care',
     description: 'Immediate care for dental emergencies available when you need us most.',
-    image: 'https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg',
+    image: 'https://images.pexels.com/photos/305568/pexels-photo-305568.jpeg?auto=compress&cs=tinysrgb&w=600&q=80',
     icon: 'AlertCircle',
   },
 ];
@@ -55,7 +55,7 @@ export const teamMembers = [
     name: 'Dr. Sarah Johnson',
     role: 'Chief Dentist & Founder',
     specialty: 'Cosmetic & Restorative Dentistry',
-    image: 'https://images.unsplash.com/photo-1606811842243-af7e16970c1f',
+    image: 'https://images.unsplash.com/photo-1606811842243-af7e16970c1f?auto=format&fit=crop&w=400&q=80',
     bio: '15+ years of experience in transforming smiles',
   },
   {
@@ -63,7 +63,7 @@ export const teamMembers = [
     name: 'Dr. Michael Chen',
     role: 'Orthodontist',
     specialty: 'Orthodontics & Aligners',
-    image: 'https://images.unsplash.com/photo-1744723856265-866d19b9cf1a',
+    image: 'https://images.unsplash.com/photo-1744723856265-866d19b9cf1a?auto=format&fit=crop&w=400&q=80',
     bio: 'Specialist in modern orthodontic solutions',
   },
   {
@@ -71,7 +71,7 @@ export const teamMembers = [
     name: 'Dr. Emily Rodriguez',
     role: 'Pediatric Dentist',
     specialty: "Children's Dentistry",
-    image: 'https://images.pexels.com/photos/5622004/pexels-photo-5622004.jpeg',
+    image: 'https://images.pexels.com/photos/5622004/pexels-photo-5622004.jpeg?auto=compress&cs=tinysrgb&w=400&q=80',
     bio: 'Making dental visits fun for kids',
   },
   {
@@ -79,7 +79,7 @@ export const teamMembers = [
     name: 'Dr. James Williams',
     role: 'Oral Surgeon',
     specialty: 'Surgical Procedures & Implants',
-    image: 'https://images.pexels.com/photos/14052564/pexels-photo-14052564.jpeg',
+    image: 'https://images.pexels.com/photos/14052564/pexels-photo-14052564.jpeg?auto=compress&cs=tinysrgb&w=400&q=80',
     bio: 'Expert in complex dental surgeries',
   },
 ];

@@ -30,7 +30,11 @@ const Header = () => {
   const scrollToSection = (sectionId) => {
     const element = document.getElementById(sectionId);
     if (element) {
-      element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      if (window.lenis) {
+        window.lenis.scrollTo(element, { offset: 0, duration: 1.2 });
+      } else {
+        element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
       setIsMobileMenuOpen(false);
     }
   };
@@ -47,9 +51,8 @@ const Header = () => {
   return (
     <header
       ref={headerRef}
-      className={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${
-        isScrolled ? 'bg-white py-3 shadow-lg' : 'bg-white/95 py-4 backdrop-blur-sm'
-      }`}
+      className={`fixed top-0 right-0 left-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white py-3 shadow-lg' : 'bg-white/95 py-4 backdrop-blur-sm'
+        }`}
     >
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between">
