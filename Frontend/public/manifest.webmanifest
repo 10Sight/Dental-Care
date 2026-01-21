@@ -1,0 +1,9 @@
+{
+  "name": "Dental Smile",
+  "short_name": "Dental Smile",
+  "description": "Professional dental clinic website",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14b8a6"
+}
